@@ -2,6 +2,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 from risk_engine import tier, inherent
+from dashboard_metrics import inventory_metrics
 
 st.set_page_config(page_title='TPRM360', layout='wide')
 DATA = Path(__file__).parent / 'data' / 'vendors.csv'
@@ -11,14 +12,21 @@ ai = pd.read_csv(DATA.parent / 'ai_use_cases.csv', keep_default_na=False)
 fp = pd.read_csv(DATA.parent / 'fourth_parties.csv', keep_default_na=False)
 links = pd.read_csv(DATA.parent / 'fourth_party_links.csv', keep_default_na=False)
 st.sidebar.title('TPRM360')
-st.sidebar.caption('v0.2.1 | Portfolio prototype')
+st.sidebar.caption('v0.2.2 | Portfolio prototype')
 page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','Vendor profile','Engagement inventory','AI use cases','Fourth-party dependencies','About'])
 st.caption('Synthetic data only • Not a production compliance solution')
 if page == 'Dashboard':
     st.title('Enterprise third-party risk dashboard')
-    cols = st.columns(4)
-    for col,label,value in zip(cols,['Total vendors','Traditional vendors','AI vendors','Critical inherent risk'],[len(df),sum(df.vendor_type=='Traditional'),sum(df.vendor_type=='AI'),sum(df.inherent_tier=='Critical')]):
-        col.metric(label,int(value))
+    metrics = inventory_metrics(df, eng, ai, fp, links)
+    for heading, labels in [
+        ('Third-party inventory overview', list(metrics)[:4]),
+        ('Engagement & dependency overview', list(metrics)[4:]),
+    ]:
+        st.subheader(heading)
+        for col, label in zip(st.columns(4), labels):
+            col.metric(label, metrics[label])
+    st.subheader('Vendor classification')
+    st.bar_chart(df.vendor_type.value_counts())
     st.subheader('Illustrative inherent risk distribution')
     st.bar_chart(pd.crosstab(df.inherent_tier,df.vendor_type).reindex(['Critical','High','Medium','Low'],fill_value=0))
     st.subheader('Assessment status')
@@ -70,6 +78,11 @@ elif page == 'AI use cases':
     st.dataframe(ai.merge(eng[['engagement_id','vendor_id']],on='engagement_id'),hide_index=True)
 elif page == 'Fourth-party dependencies':
     st.title('Fourth-party dependency inventory')
+    c1, c2 = st.columns(2)
+    c1.metric('Fourth-party organizations', fp.fourth_party_id.nunique())
+    c2.metric('Fourth-party dependency links', links.dependency_id.nunique())
+    st.subheader('Registered fourth parties')
+    st.dataframe(fp, hide_index=True)
     view = links.merge(fp,on='fourth_party_id').merge(eng[['engagement_id','vendor_id']],on='engagement_id')
     st.dataframe(view,hide_index=True)
     st.subheader('Concentration by distinct directly contracted vendors')
