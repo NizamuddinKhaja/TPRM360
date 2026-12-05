@@ -1,0 +1,49 @@
+use_case_id,engagement_id,purpose,model_dependency,autonomy,human_oversight,customer_data_training,regulatory_classification,model_provider_name
+AI-001,ENG-061-01,Large language models,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-002,ENG-062-01,Foundation model APIs,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-003,ENG-063-01,Multimodal AI models,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-004,ENG-064-01,Enterprise language models,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-005,ENG-065-01,Embedding and reasoning models,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-006,ENG-065-02,Embedding and reasoning models - secondary support service,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-007,ENG-066-01,Enterprise AI assistant,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-008,ENG-067-01,Generative content creation,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-009,ENG-068-01,AI document generation,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-010,ENG-069-01,Language translation,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-011,ENG-070-01,Generative image and media,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-012,ENG-070-02,Generative image and media - secondary support service,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-013,ENG-071-01,AI coding assistant,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-014,ENG-072-01,AI-powered analytics,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-015,ENG-073-01,Enterprise knowledge assistant,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-016,ENG-074-01,AI-enabled CRM,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-017,ENG-075-01,AI-driven risk analytics,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-018,ENG-075-02,AI-driven risk analytics - secondary support service,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-019,ENG-076-01,AI cybersecurity detection,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-020,ENG-077-01,AI customer support,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-021,ENG-078-01,Predictive analytics,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-022,ENG-079-01,Financial intelligence,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-023,ENG-080-01,AI clinical decision support,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-024,ENG-080-02,AI clinical decision support - secondary support service,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-025,ENG-081-01,AI contract analysis,FP-003,Assistive,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-026,ENG-082-01,Autonomous enterprise agents,FP-003,Action execution,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-027,ENG-083-01,MCP connector orchestration,FP-003,Action execution,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-028,ENG-084-01,Workflow automation agents,FP-003,Action execution,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-029,ENG-085-01,AI tool execution platform,FP-003,Action execution,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-030,ENG-085-02,AI tool execution platform - secondary support service,FP-003,Action execution,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-031,ENG-086-01,Multi-agent orchestration,FP-003,Action execution,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-032,ENG-087-01,GPU infrastructure,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-033,ENG-088-01,AI model hosting,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-034,ENG-089-01,Model inference services,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-035,ENG-090-01,AI model storage and deployment,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-036,ENG-090-02,AI model storage and deployment - secondary support service,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-037,ENG-091-01,AI training datasets,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-038,ENG-092-01,Data annotation,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-039,ENG-093-01,Synthetic data generation,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-040,ENG-094-01,AI candidate screening,FP-003,Decision support,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-041,ENG-095-01,Automated recruitment,FP-003,Decision support,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-042,ENG-095-02,Automated recruitment - secondary support service,FP-003,Decision support,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-043,ENG-096-01,AI credit decision-making,FP-003,Decision support,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-044,ENG-097-01,Automated decision support,FP-003,Decision support,Unverified,Unknown,Pending review,ApexNeuron Research
+AI-045,ENG-098-01,AI governance consulting,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-046,ENG-099-01,AI model validation,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-047,ENG-100-01,Custom AI development,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify
+AI-048,ENG-100-02,Custom AI development - secondary support service,Not applicable / verify,Assistive,Unverified,Unknown,Pending review,Not applicable / verify

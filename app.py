@@ -6,9 +6,13 @@ from risk_engine import tier, inherent
 st.set_page_config(page_title='TPRM360', layout='wide')
 DATA = Path(__file__).parent / 'data' / 'vendors.csv'
 df = pd.read_csv(DATA)
+eng = pd.read_csv(DATA.parent / 'engagements.csv', keep_default_na=False)
+ai = pd.read_csv(DATA.parent / 'ai_use_cases.csv', keep_default_na=False)
+fp = pd.read_csv(DATA.parent / 'fourth_parties.csv', keep_default_na=False)
+links = pd.read_csv(DATA.parent / 'fourth_party_links.csv', keep_default_na=False)
 st.sidebar.title('TPRM360')
-st.sidebar.caption('v0.1.0 | Portfolio prototype')
-page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','About'])
+st.sidebar.caption('v0.2.1 | Portfolio prototype')
+page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','Vendor profile','Engagement inventory','AI use cases','Fourth-party dependencies','About'])
 st.caption('Synthetic data only • Not a production compliance solution')
 if page == 'Dashboard':
     st.title('Enterprise third-party risk dashboard')
@@ -32,6 +36,45 @@ elif page == 'Vendor inventory':
     st.write(f'{len(view)} vendors')
     st.dataframe(view,hide_index=True,use_container_width=True)
     st.download_button('Export filtered inventory',view.to_csv(index=False),'vendors.csv','text/csv')
+elif page == 'Vendor profile':
+    st.title('Vendor relationship profile')
+    selected = st.selectbox('Vendor', df.vendor_id+' | '+df.vendor_name)
+    vid = selected.split(' | ')[0]
+    record = df[df.vendor_id == vid].iloc[0]
+    subset = eng[eng.vendor_id == vid]
+    st.header(record.vendor_name)
+    st.caption(record.legal_entity_name)
+    st.write(record.vendor_description)
+    st.write(record.to_frame('Value'))
+    st.metric('Engagements',len(subset))
+    st.metric('Highest engagement inherent risk',tier(subset.inherent_score.max()))
+    st.caption('Seeded scores; maximum roll-up is for direct engagements only.')
+    st.dataframe(subset,hide_index=True)
+    st.subheader('Child vendor relationships')
+    st.dataframe(df[df.parent_vendor_id == vid][['vendor_id','vendor_name']],hide_index=True)
+    st.subheader('AI use cases')
+    st.dataframe(ai[ai.engagement_id.isin(subset.engagement_id)],hide_index=True)
+    st.subheader('Fourth-party dependencies')
+    st.dataframe(links[links.engagement_id.isin(subset.engagement_id)].merge(fp,on='fourth_party_id'),hide_index=True)
+elif page == 'Engagement inventory':
+    st.title('Engagement inventory')
+    owner = st.selectbox('Business owner',['All']+sorted(eng.business_owner.unique().tolist()))
+    view = eng if owner == 'All' else eng[eng.business_owner == owner]
+    st.metric('Engagements',len(view))
+    st.dataframe(view,hide_index=True)
+    st.download_button('Export engagements',view.to_csv(index=False),'engagements.csv','text/csv')
+elif page == 'AI use cases':
+    st.title('AI use-case inventory')
+    st.metric('AI use cases',len(ai))
+    st.info('Unknown training usage and pending legal classifications require review; no automatic approval.')
+    st.dataframe(ai.merge(eng[['engagement_id','vendor_id']],on='engagement_id'),hide_index=True)
+elif page == 'Fourth-party dependencies':
+    st.title('Fourth-party dependency inventory')
+    view = links.merge(fp,on='fourth_party_id').merge(eng[['engagement_id','vendor_id']],on='engagement_id')
+    st.dataframe(view,hide_index=True)
+    st.subheader('Concentration by distinct directly contracted vendors')
+    st.bar_chart(view.groupby('name').vendor_id.nunique())
+    st.caption('Illustrative dependency counts, not verified exposure or concentration risk ratings.')
 elif page == 'Risk scoring lab':
     st.title('Inherent risk scoring lab')
     st.info('Sandbox only: ratings are entered manually; results do not change inventory records.')
