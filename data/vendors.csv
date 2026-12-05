@@ -1,0 +1,101 @@
+vendor_id,vendor_name,vendor_type,service_category,industry,inherent_score,inherent_tier,assessment_status
+VND-001,Fictional Cloud hosting 01,Traditional,Cloud hosting,Manufacturing,57,High,Completed
+VND-002,Fictional Cloud hosting 02,Traditional,Cloud hosting,Technology,58,High,Overdue
+VND-003,Fictional Cloud hosting 03,Traditional,Cloud hosting,Manufacturing,10,Low,Not started
+VND-004,Fictional Cloud hosting 04,Traditional,Cloud hosting,BFSI,38,Medium,Overdue
+VND-005,Fictional Cloud hosting 05,Traditional,Cloud hosting,BFSI,78,Critical,Completed
+VND-006,Fictional Cloud hosting 06,Traditional,Cloud hosting,BFSI,9,Low,In progress
+VND-007,Fictional Cloud hosting 07,Traditional,Cloud hosting,Healthcare,45,Medium,In progress
+VND-008,Fictional Cloud hosting 08,Traditional,Cloud hosting,BFSI,53,High,Completed
+VND-009,Fictional Cloud hosting 09,Traditional,Cloud hosting,BFSI,55,High,Overdue
+VND-010,Fictional Cloud hosting 10,Traditional,Cloud hosting,Technology,29,Medium,In progress
+VND-011,Fictional Traditional SaaS 01,Traditional,Traditional SaaS,Technology,34,Medium,Not started
+VND-012,Fictional Traditional SaaS 02,Traditional,Traditional SaaS,Technology,18,Low,Completed
+VND-013,Fictional Traditional SaaS 03,Traditional,Traditional SaaS,Manufacturing,54,High,Not started
+VND-014,Fictional Traditional SaaS 04,Traditional,Traditional SaaS,Manufacturing,34,Medium,Not started
+VND-015,Fictional Traditional SaaS 05,Traditional,Traditional SaaS,Technology,3,Low,In progress
+VND-016,Fictional Traditional SaaS 06,Traditional,Traditional SaaS,Healthcare,35,Medium,Completed
+VND-017,Fictional Traditional SaaS 07,Traditional,Traditional SaaS,Manufacturing,32,Medium,Not started
+VND-018,Fictional Traditional SaaS 08,Traditional,Traditional SaaS,BFSI,14,Low,Not started
+VND-019,Fictional Traditional SaaS 09,Traditional,Traditional SaaS,BFSI,61,High,In progress
+VND-020,Fictional Traditional SaaS 10,Traditional,Traditional SaaS,BFSI,48,Medium,Overdue
+VND-021,Fictional Managed IT and security 01,Traditional,Managed IT and security,Healthcare,83,Critical,In progress
+VND-022,Fictional Managed IT and security 02,Traditional,Managed IT and security,Technology,46,Medium,Completed
+VND-023,Fictional Managed IT and security 03,Traditional,Managed IT and security,BFSI,50,Medium,Overdue
+VND-024,Fictional Managed IT and security 04,Traditional,Managed IT and security,BFSI,45,Medium,Overdue
+VND-025,Fictional Managed IT and security 05,Traditional,Managed IT and security,Healthcare,43,Medium,Completed
+VND-026,Fictional Managed IT and security 06,Traditional,Managed IT and security,Technology,19,Low,Not started
+VND-027,Fictional Managed IT and security 07,Traditional,Managed IT and security,BFSI,75,High,In progress
+VND-028,Fictional Managed IT and security 08,Traditional,Managed IT and security,Healthcare,5,Low,Completed
+VND-029,Fictional Payments 01,Traditional,Payments,Manufacturing,3,Low,In progress
+VND-030,Fictional Payments 02,Traditional,Payments,Manufacturing,32,Medium,Completed
+VND-031,Fictional Payments 03,Traditional,Payments,Manufacturing,20,Low,Completed
+VND-032,Fictional Payments 04,Traditional,Payments,Manufacturing,39,Medium,Not started
+VND-033,Fictional Payments 05,Traditional,Payments,Manufacturing,45,Medium,Completed
+VND-034,Fictional Healthcare services 01,Traditional,Healthcare services,BFSI,73,High,Not started
+VND-035,Fictional Healthcare services 02,Traditional,Healthcare services,Technology,65,High,Overdue
+VND-036,Fictional Healthcare services 03,Traditional,Healthcare services,Healthcare,97,Critical,Overdue
+VND-037,Fictional Healthcare services 04,Traditional,Healthcare services,Manufacturing,56,High,In progress
+VND-038,Fictional Healthcare services 05,Traditional,Healthcare services,Technology,39,Medium,In progress
+VND-039,Fictional Consulting 01,Traditional,Consulting,Manufacturing,28,Medium,Not started
+VND-040,Fictional Consulting 02,Traditional,Consulting,BFSI,0,Low,Overdue
+VND-041,Fictional Consulting 03,Traditional,Consulting,Manufacturing,30,Medium,In progress
+VND-042,Fictional Consulting 04,Traditional,Consulting,Manufacturing,10,Low,Not started
+VND-043,Fictional Consulting 05,Traditional,Consulting,BFSI,4,Low,In progress
+VND-044,Fictional Payroll 01,Traditional,Payroll,Manufacturing,75,High,In progress
+VND-045,Fictional Payroll 02,Traditional,Payroll,Technology,41,Medium,In progress
+VND-046,Fictional Payroll 03,Traditional,Payroll,Manufacturing,83,Critical,Not started
+VND-047,Fictional Payroll 04,Traditional,Payroll,Healthcare,35,Medium,In progress
+VND-048,Fictional Payroll 05,Traditional,Payroll,BFSI,68,High,Not started
+VND-049,Fictional Telecom 01,Traditional,Telecom,Technology,13,Low,Overdue
+VND-050,Fictional Telecom 02,Traditional,Telecom,Technology,0,Low,In progress
+VND-051,Fictional Telecom 03,Traditional,Telecom,BFSI,17,Low,Completed
+VND-052,Fictional Telecom 04,Traditional,Telecom,Manufacturing,46,Medium,Overdue
+VND-053,Fictional BPO 01,Traditional,BPO,Technology,55,High,In progress
+VND-054,Fictional BPO 02,Traditional,BPO,Manufacturing,43,Medium,Not started
+VND-055,Fictional BPO 03,Traditional,BPO,Technology,53,High,Completed
+VND-056,Fictional BPO 04,Traditional,BPO,BFSI,85,Critical,Overdue
+VND-057,Fictional Facilities 01,Traditional,Facilities,Technology,36,Medium,Overdue
+VND-058,Fictional Facilities 02,Traditional,Facilities,Healthcare,37,Medium,Not started
+VND-059,Fictional Facilities 03,Traditional,Facilities,BFSI,40,Medium,Not started
+VND-060,Fictional Facilities 04,Traditional,Facilities,Manufacturing,72,High,Overdue
+VND-061,Fictional Foundation model 01,AI,Foundation model,Technology,72,High,Not started
+VND-062,Fictional Foundation model 02,AI,Foundation model,Technology,40,Medium,Overdue
+VND-063,Fictional Foundation model 03,AI,Foundation model,Manufacturing,58,High,Not started
+VND-064,Fictional Foundation model 04,AI,Foundation model,Technology,54,High,Overdue
+VND-065,Fictional Foundation model 05,AI,Foundation model,BFSI,63,High,Completed
+VND-066,Fictional Generative AI SaaS 01,AI,Generative AI SaaS,Manufacturing,74,High,Not started
+VND-067,Fictional Generative AI SaaS 02,AI,Generative AI SaaS,Manufacturing,4,Low,Overdue
+VND-068,Fictional Generative AI SaaS 03,AI,Generative AI SaaS,Healthcare,18,Low,Not started
+VND-069,Fictional Generative AI SaaS 04,AI,Generative AI SaaS,Manufacturing,45,Medium,Not started
+VND-070,Fictional Generative AI SaaS 05,AI,Generative AI SaaS,Manufacturing,70,High,Completed
+VND-071,Fictional Generative AI SaaS 06,AI,Generative AI SaaS,Healthcare,76,Critical,Overdue
+VND-072,Fictional Generative AI SaaS 07,AI,Generative AI SaaS,Healthcare,39,Medium,Overdue
+VND-073,Fictional Generative AI SaaS 08,AI,Generative AI SaaS,Healthcare,72,High,In progress
+VND-074,Fictional AI-enabled SaaS 01,AI,AI-enabled SaaS,Manufacturing,60,High,Completed
+VND-075,Fictional AI-enabled SaaS 02,AI,AI-enabled SaaS,Technology,90,Critical,In progress
+VND-076,Fictional AI-enabled SaaS 03,AI,AI-enabled SaaS,Healthcare,87,Critical,Not started
+VND-077,Fictional AI-enabled SaaS 04,AI,AI-enabled SaaS,Manufacturing,97,Critical,In progress
+VND-078,Fictional AI-enabled SaaS 05,AI,AI-enabled SaaS,Technology,73,High,Not started
+VND-079,Fictional AI-enabled SaaS 06,AI,AI-enabled SaaS,Healthcare,63,High,Overdue
+VND-080,Fictional AI-enabled SaaS 07,AI,AI-enabled SaaS,BFSI,38,Medium,Completed
+VND-081,Fictional AI-enabled SaaS 08,AI,AI-enabled SaaS,BFSI,94,Critical,Completed
+VND-082,Fictional Agentic AI and MCP 01,AI,Agentic AI and MCP,Healthcare,70,High,Completed
+VND-083,Fictional Agentic AI and MCP 02,AI,Agentic AI and MCP,Manufacturing,2,Low,Overdue
+VND-084,Fictional Agentic AI and MCP 03,AI,Agentic AI and MCP,BFSI,48,Medium,Overdue
+VND-085,Fictional Agentic AI and MCP 04,AI,Agentic AI and MCP,Manufacturing,95,Critical,In progress
+VND-086,Fictional Agentic AI and MCP 05,AI,Agentic AI and MCP,Healthcare,44,Medium,Overdue
+VND-087,Fictional AI infrastructure 01,AI,AI infrastructure,Healthcare,20,Low,In progress
+VND-088,Fictional AI infrastructure 02,AI,AI infrastructure,Manufacturing,82,Critical,Not started
+VND-089,Fictional AI infrastructure 03,AI,AI infrastructure,Technology,84,Critical,Completed
+VND-090,Fictional AI infrastructure 04,AI,AI infrastructure,Technology,8,Low,Overdue
+VND-091,Fictional Training data 01,AI,Training data,Manufacturing,48,Medium,Not started
+VND-092,Fictional Training data 02,AI,Training data,Technology,60,High,Completed
+VND-093,Fictional Training data 03,AI,Training data,BFSI,59,High,Completed
+VND-094,Fictional AI recruitment 01,AI,AI recruitment,BFSI,92,Critical,Not started
+VND-095,Fictional AI recruitment 02,AI,AI recruitment,Healthcare,34,Medium,Overdue
+VND-096,Fictional AI recruitment 03,AI,AI recruitment,Technology,35,Medium,In progress
+VND-097,Fictional AI recruitment 04,AI,AI recruitment,Healthcare,67,High,Not started
+VND-098,Fictional AI consulting 01,AI,AI consulting,BFSI,41,Medium,Not started
+VND-099,Fictional AI consulting 02,AI,AI consulting,BFSI,62,High,Not started
+VND-100,Fictional AI consulting 03,AI,AI consulting,Manufacturing,82,Critical,Overdue

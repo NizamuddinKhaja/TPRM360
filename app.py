@@ -1,0 +1,52 @@
+from pathlib import Path
+import pandas as pd
+import streamlit as st
+from risk_engine import tier, inherent
+
+st.set_page_config(page_title='TPRM360', layout='wide')
+DATA = Path(__file__).parent / 'data' / 'vendors.csv'
+df = pd.read_csv(DATA)
+st.sidebar.title('TPRM360')
+st.sidebar.caption('v0.1.0 | Portfolio prototype')
+page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','About'])
+st.caption('Synthetic data only • Not a production compliance solution')
+if page == 'Dashboard':
+    st.title('Enterprise third-party risk dashboard')
+    cols = st.columns(4)
+    for col,label,value in zip(cols,['Total vendors','Traditional vendors','AI vendors','Critical inherent risk'],[len(df),sum(df.vendor_type=='Traditional'),sum(df.vendor_type=='AI'),sum(df.inherent_tier=='Critical')]):
+        col.metric(label,int(value))
+    st.subheader('Illustrative inherent risk distribution')
+    st.bar_chart(pd.crosstab(df.inherent_tier,df.vendor_type).reindex(['Critical','High','Medium','Low'],fill_value=0))
+    st.subheader('Assessment status')
+    st.bar_chart(df.assessment_status.value_counts())
+    st.info('Dashboard scores are seeded demonstration values, not completed assessments.')
+elif page == 'Vendor inventory':
+    st.title('Third-party inventory')
+    kind = st.selectbox('Vendor type',['All','Traditional','AI'])
+    risk = st.selectbox('Inherent risk',['All','Critical','High','Medium','Low'])
+    query = st.text_input('Search vendor name or ID')
+    view = df.copy()
+    if kind != 'All': view = view[view.vendor_type == kind]
+    if risk != 'All': view = view[view.inherent_tier == risk]
+    if query: view = view[view.vendor_name.str.contains(query,case=False,regex=False) | view.vendor_id.str.contains(query,case=False,regex=False)]
+    st.write(f'{len(view)} vendors')
+    st.dataframe(view,hide_index=True,use_container_width=True)
+    st.download_button('Export filtered inventory',view.to_csv(index=False),'vendors.csv','text/csv')
+elif page == 'Risk scoring lab':
+    st.title('Inherent risk scoring lab')
+    st.info('Sandbox only: ratings are entered manually; results do not change inventory records.')
+    vendor = st.selectbox('Vendor',df.vendor_id+' | '+df.vendor_name)
+    record = df.loc[df.vendor_id == vendor.split(' | ')[0]].iloc[0]
+    is_ai = record.vendor_type == 'AI'
+    domains = [('Data privacy',20),('Autonomy',15),('Model security',15),('Human and business impact',15),('Regulatory exposure',10),('Reliability',10),('AI supply chain',10),('Transparency',5)] if is_ai else [('Data security',25),('Business criticality',20),('System access',15),('Regulatory exposure',15),('Operational dependency',10),('Fourth parties',10),('Geographic risk',5)]
+    st.write('Assessment pathway:',record.vendor_type)
+    st.caption('0 = no exposure; 5 = very high exposure. Unknown exposure must be investigated, not scored zero.')
+    ratings = [st.slider(f'{name} ({weight}%)',0,5,3,key=f'{record.vendor_id}-{name}') for name,weight in domains]
+    score = inherent(ratings,[w for _,w in domains])
+    st.metric('Illustrative inherent risk',f'{score:.2f}/100')
+    st.write('Risk tier:',tier(score))
+    st.warning('No approval decision is made by this preliminary score.')
+else:
+    st.title('About TPRM360')
+    st.write('Independent portfolio prototype for traditional and AI vendor risk governance. All records are synthetic.')
+    st.write('Planned: evidence evaluation, residual risk, mandatory gates, governance, AI impact and reporting.')
