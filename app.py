@@ -3,6 +3,7 @@ import pandas as pd
 import streamlit as st
 from risk_engine import tier, inherent
 from dashboard_metrics import inventory_metrics
+from ira_page import render
 
 st.set_page_config(page_title='TPRM360', layout='wide')
 DATA = Path(__file__).parent / 'data' / 'vendors.csv'
@@ -12,8 +13,8 @@ ai = pd.read_csv(DATA.parent / 'ai_use_cases.csv', keep_default_na=False)
 fp = pd.read_csv(DATA.parent / 'fourth_parties.csv', keep_default_na=False)
 links = pd.read_csv(DATA.parent / 'fourth_party_links.csv', keep_default_na=False)
 st.sidebar.title('TPRM360')
-st.sidebar.caption('v0.2.2 | Portfolio prototype')
-page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','Vendor profile','Engagement inventory','AI use cases','Fourth-party dependencies','About'])
+st.sidebar.caption('v0.3.0 | Portfolio prototype')
+page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','Traditional inherent risk assessment','Vendor profile','Engagement inventory','AI use cases','Fourth-party dependencies','About'])
 st.caption('Synthetic data only • Not a production compliance solution')
 if page == 'Dashboard':
     st.title('Enterprise third-party risk dashboard')
@@ -88,6 +89,8 @@ elif page == 'Fourth-party dependencies':
     st.subheader('Concentration by distinct directly contracted vendors')
     st.bar_chart(view.groupby('name').vendor_id.nunique())
     st.caption('Illustrative dependency counts, not verified exposure or concentration risk ratings.')
+elif page == 'Traditional inherent risk assessment':
+    render(df,eng)
 elif page == 'Risk scoring lab':
     st.title('Inherent risk scoring lab')
     st.info('Sandbox only: ratings are entered manually; results do not change inventory records.')
