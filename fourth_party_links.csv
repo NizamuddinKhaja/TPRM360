@@ -1,0 +1,73 @@
+dependency_id,engagement_id,fourth_party_id,dependency_type,verification_status
+DEP-001,ENG-003-01,FP-002,Hosting,Unverified
+DEP-002,ENG-006-01,FP-001,Hosting,Unverified
+DEP-003,ENG-009-01,FP-002,Hosting,Unverified
+DEP-004,ENG-012-01,FP-001,Hosting,Unverified
+DEP-005,ENG-015-01,FP-002,Hosting,Unverified
+DEP-006,ENG-015-02,FP-002,Hosting,Unverified
+DEP-007,ENG-018-01,FP-001,Hosting,Unverified
+DEP-008,ENG-021-01,FP-002,Hosting,Unverified
+DEP-009,ENG-024-01,FP-001,Hosting,Unverified
+DEP-010,ENG-027-01,FP-002,Hosting,Unverified
+DEP-011,ENG-030-01,FP-001,Hosting,Unverified
+DEP-012,ENG-030-02,FP-001,Hosting,Unverified
+DEP-013,ENG-033-01,FP-002,Hosting,Unverified
+DEP-014,ENG-036-01,FP-001,Hosting,Unverified
+DEP-015,ENG-039-01,FP-002,Hosting,Unverified
+DEP-016,ENG-042-01,FP-001,Hosting,Unverified
+DEP-017,ENG-045-01,FP-002,Hosting,Unverified
+DEP-018,ENG-045-02,FP-002,Hosting,Unverified
+DEP-019,ENG-048-01,FP-001,Hosting,Unverified
+DEP-020,ENG-051-01,FP-002,Hosting,Unverified
+DEP-021,ENG-054-01,FP-001,Hosting,Unverified
+DEP-022,ENG-057-01,FP-002,Hosting,Unverified
+DEP-023,ENG-060-01,FP-001,Hosting,Unverified
+DEP-024,ENG-060-02,FP-001,Hosting,Unverified
+DEP-025,ENG-061-01,FP-002,Hosting,Unverified
+DEP-026,ENG-062-01,FP-001,Hosting,Unverified
+DEP-027,ENG-063-01,FP-002,Hosting,Unverified
+DEP-028,ENG-064-01,FP-001,Hosting,Unverified
+DEP-029,ENG-065-01,FP-002,Hosting,Unverified
+DEP-030,ENG-065-02,FP-002,Hosting,Unverified
+DEP-031,ENG-066-01,FP-003,Model provider,Unverified
+DEP-032,ENG-067-01,FP-003,Model provider,Unverified
+DEP-033,ENG-068-01,FP-003,Model provider,Unverified
+DEP-034,ENG-069-01,FP-003,Model provider,Unverified
+DEP-035,ENG-070-01,FP-003,Model provider,Unverified
+DEP-036,ENG-070-02,FP-003,Model provider,Unverified
+DEP-037,ENG-071-01,FP-003,Model provider,Unverified
+DEP-038,ENG-072-01,FP-003,Model provider,Unverified
+DEP-039,ENG-073-01,FP-003,Model provider,Unverified
+DEP-040,ENG-074-01,FP-003,Model provider,Unverified
+DEP-041,ENG-075-01,FP-003,Model provider,Unverified
+DEP-042,ENG-075-02,FP-003,Model provider,Unverified
+DEP-043,ENG-076-01,FP-003,Model provider,Unverified
+DEP-044,ENG-077-01,FP-003,Model provider,Unverified
+DEP-045,ENG-078-01,FP-003,Model provider,Unverified
+DEP-046,ENG-079-01,FP-003,Model provider,Unverified
+DEP-047,ENG-080-01,FP-003,Model provider,Unverified
+DEP-048,ENG-080-02,FP-003,Model provider,Unverified
+DEP-049,ENG-081-01,FP-003,Model provider,Unverified
+DEP-050,ENG-082-01,FP-003,Model provider,Unverified
+DEP-051,ENG-083-01,FP-003,Model provider,Unverified
+DEP-052,ENG-084-01,FP-003,Model provider,Unverified
+DEP-053,ENG-085-01,FP-003,Model provider,Unverified
+DEP-054,ENG-085-02,FP-003,Model provider,Unverified
+DEP-055,ENG-086-01,FP-003,Model provider,Unverified
+DEP-056,ENG-087-01,FP-002,Hosting,Unverified
+DEP-057,ENG-088-01,FP-001,Hosting,Unverified
+DEP-058,ENG-089-01,FP-002,Hosting,Unverified
+DEP-059,ENG-090-01,FP-001,Hosting,Unverified
+DEP-060,ENG-090-02,FP-001,Hosting,Unverified
+DEP-061,ENG-091-01,FP-002,Hosting,Unverified
+DEP-062,ENG-092-01,FP-001,Hosting,Unverified
+DEP-063,ENG-093-01,FP-002,Hosting,Unverified
+DEP-064,ENG-094-01,FP-003,Model provider,Unverified
+DEP-065,ENG-095-01,FP-003,Model provider,Unverified
+DEP-066,ENG-095-02,FP-003,Model provider,Unverified
+DEP-067,ENG-096-01,FP-003,Model provider,Unverified
+DEP-068,ENG-097-01,FP-003,Model provider,Unverified
+DEP-069,ENG-098-01,FP-001,Hosting,Unverified
+DEP-070,ENG-099-01,FP-002,Hosting,Unverified
+DEP-071,ENG-100-01,FP-001,Hosting,Unverified
+DEP-072,ENG-100-02,FP-001,Hosting,Unverified

@@ -13,7 +13,7 @@ ai = pd.read_csv(DATA.parent / 'ai_use_cases.csv', keep_default_na=False)
 fp = pd.read_csv(DATA.parent / 'fourth_parties.csv', keep_default_na=False)
 links = pd.read_csv(DATA.parent / 'fourth_party_links.csv', keep_default_na=False)
 st.sidebar.title('TPRM360')
-st.sidebar.caption('v0.3.0 | Portfolio prototype')
+st.sidebar.caption('v0.3.1 | Portfolio prototype')
 page = st.sidebar.radio('Navigation', ['Dashboard','Vendor inventory','Risk scoring lab','Traditional inherent risk assessment','Vendor profile','Engagement inventory','AI use cases','Fourth-party dependencies','About'])
 st.caption('Synthetic data only • Not a production compliance solution')
 if page == 'Dashboard':
